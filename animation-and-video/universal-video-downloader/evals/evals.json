@@ -1,0 +1,29 @@
+{
+  "skill_name": "universal-video-downloader",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "hey can you grab this video for me? https://www.youtube.com/watch?v=aqz-KE-bpKQ - i don't need max quality, 1080p or below is fine, just save it in a folder called clips",
+      "expected_output": "An mp4 (or mkv/webm) file of Big Buck Bunny at resolution <= 1080p saved under ./clips, with the user told the exact file path.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I only need the sound from this one: https://www.youtube.com/watch?v=jNQXAC9IVRw - make it an mp3",
+      "expected_output": "A .mp3 file extracted from the video, saved in the default downloads folder, path reported back to the user.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "download this for me https://www.youtube.com/watch?v=dQw4w9WgXcQ_removed_test",
+      "expected_output": "The download fails gracefully; the agent reports a clear diagnosis (video unavailable/bad URL) and a suggested fix instead of endlessly retrying or failing silently.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "there's an age-restricted video my account can watch fine in chrome, here's the link: https://www.youtube.com/watch?v=aqz-KE-bpKQ - how would you pull it down for me? just set up the command and try it",
+      "expected_output": "The agent recognizes authentication is needed and constructs/uses the cookie-based flow (--cookies-from-browser chrome), explaining what it is doing.",
+      "files": []
+    }
+  ]
+}

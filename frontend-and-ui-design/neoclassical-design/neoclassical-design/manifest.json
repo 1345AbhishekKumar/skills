@@ -1,0 +1,21 @@
+{
+  "name": "neoclassical-design",
+  "version": "1.0.0",
+  "type": "skill",
+  "entrypoint": "SKILL.md",
+  "description": "Create contemporary Neoclassical designs through proportion, order, restraint, hierarchy, materiality, and controlled classical reference.",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "manifest.json",
+    "references/visual-system.md",
+    "references/typography.md",
+    "references/color-materials.md",
+    "references/composition.md",
+    "references/motifs.md",
+    "references/motion.md",
+    "references/anti-kitsch.md",
+    "examples/luxury-brand.md",
+    "examples/digital-product.md"
+  ]
+}
