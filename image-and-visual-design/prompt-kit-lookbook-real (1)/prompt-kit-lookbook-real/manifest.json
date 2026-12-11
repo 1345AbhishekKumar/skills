@@ -1,0 +1,7 @@
+{
+  "name": "prompt-kit-lookbook-real",
+  "version": "1.0.0",
+  "description": "Generates a precise 4K editorial fashion prompt based on a shared aesthetic, anchored by strict constraints to enforce ground-truth photorealism and avoid synthetic artifacts.",
+  "author": "user",
+  "entry": "SKILL.md"
+}
